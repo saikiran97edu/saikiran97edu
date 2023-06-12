@@ -1,0 +1,299 @@
+2023-05-18 07:34:13,027Z INFO  process.py:191  PID:93530, name:testcases.pe_citrix_vdi.test_citrix_remove_disk_lock.TestCitrixRemoveDiskLock.test
+2023-05-18 07:34:13,028Z INFO  nutest_test_runner.py:135  Test Params: {'pre_run_timeout': 2400, 'post_run_timeout': 6300, 'class_setup_timeout': 2400, 'class_teardown_timeout': 2400, 'setup_timeout': 2400, 'teardown_timeout': 2400, 'test_timeout': 36000, 'interface_type': 'ACLI', 'interface_retries': 1, 'interface_retry_interval': 10, 'pre_run': [], 'post_run': [], 'check_cluster_status': False, 'enable_cluster_init': False, 'ncc_log_collection_timeout': 1800, 'force_log_collection': False, 'upload_to_panacea_central': False, 'log_analyser_timeout': 3600, 'error_patterns': [], 'include_default_error_patterns': True, 'resource_spec': [], 'ignore_cluster_can_destroy': 'false', 'use_logbay': True, 'logbay_tags': ['cvm_logs', 'cvm_config', 'sysstats', 'cvm_kernel', 'ahv_config', 'ahv_logs', 'esx_config', 'esx_logs', 'hyperv_config', 'hyperv_logs', 'msp'], 'logbay_timeout': 1800, 'logbay_options': {'msp_pod': 'true', 'msp_systemd': 'true', 'kubectl_cmds': 'true', 'persistent': 'true', 'k8s_logs': 'true'}, 'logbay_in_utc': True, 'unzip_logbay_logs': True, 'run_ncc_plugin': False, 'enable_stack_dump_on_timeout': True, 'ncc_module_paths': ['health_checks'], 'ncc_plugin_list': ['run_all'], 'expected_fatals': [{'pattern': 'QFATAL', 'target': '*'}, {'pattern': '/h/exit', 'target': '*'}], 'expected_errors': [], 'skip_class_level_resource_validation': True, 'test_args': {'dir_to_check': 'C:\\Updated', 'citrix_info': {'citrix_pvs_server_ip': '10.52.129.174', 'username': 'systest\\Administrator', 'password': 'Nutanix/4u'}, 'disk_locator_name': 'new_vDisk_1', 'site_name': 'site', 'store_name': 'store'}, 'use_cluster_timestamps': True, 'dependency_loggers': ['pyeapi.eapilib'], 'Metadata': {}, 'clusters': ['10.96.164.180'], 'test_names': ['testcases.pe_citrix_vdi.test_citrix_remove_disk_lock.TestCitrixRemoveDiskLock.test'], 'test_pkg': 'testcases', 'log_dir': '/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/logs/20230518_130331', 'coverage_include': '/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/*', 'coverage_format': 'html', 'enable_async_ssh': True, 'base_url': 'http://127.0.0.1:12586', 'test_results_url': 'http://127.0.0.1:12586/api/v1/test_results', 'class_log_dir': '/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/logs/20230518_130331/pe_citrix_vdi/test_citrix_remove_disk_lock/TestCitrixRemoveDiskLock', 'test_log_dir': '/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/logs/20230518_130331/pe_citrix_vdi/test_citrix_remove_disk_lock/TestCitrixRemoveDiskLock/test', 'runner': 'test', 'relative_log': 'pe_citrix_vdi/test_citrix_remove_disk_lock/TestCitrixRemoveDiskLock/test'}
+2023-05-18 07:34:13,029Z INFO  nutest_test_runner.py:141  Test Environment variables: {"ASYNC_SSH": "1", "SKIP_COLLECTORS": "False", "_NUTEST_RUN_ID": "72c6d71d-8a4b-48c3-bb28-28e7c9f71aa2", "INTERFACE_TYPE": "ACLI", "IGNORE_CLUSTER_CAN_DESTROY": "false", "_NUTEST_AUX_LOGGERS": ",pyeapi.eapilib"}
+2023-05-18 07:34:23,044Z STAGE nutest_test_runner.py:461  ------------------------------------------------------------
+2023-05-18 07:34:23,045Z STAGE nutest_test_runner.py:461  TEST SETUP
+2023-05-18 07:34:23,046Z STAGE nutest_test_runner.py:461  ------------------------------------------------------------
+2023-05-18 07:34:23,056Z INFO  nutest_test_runner.py:473 (TS) TEST SETUP completed in 0s
+2023-05-18 07:34:23,057Z STAGE nutest_test_runner.py:426  ------------------------------------------------------------
+2023-05-18 07:34:23,057Z STAGE nutest_test_runner.py:426  TEST BODY
+2023-05-18 07:34:23,058Z STAGE nutest_test_runner.py:426  ------------------------------------------------------------
+2023-05-18 07:34:23,062Z INFO  test_citrix_remove_disk_lock.py:40 (TB) {'citrix_pvs_server_ip': '10.52.129.174', 'username': 'systest\\Administrator', 'password': 'Nutanix/4u'}
+2023-05-18 07:34:23,063Z INFO  test_citrix_remove_disk_lock.py:41 (TB) Cluster Name: auto_cluster_qms_svc_patch_testing_f31284fcb36a
+2023-05-18 07:34:23,063Z INFO  test_citrix_remove_disk_lock.py:42 (TB) Disk Locator Name: new_vDisk_1
+2023-05-18 07:34:23,064Z INFO  test_citrix_remove_disk_lock.py:43 (TB) Site Name: store
+2023-05-18 07:34:23,065Z INFO  test_citrix_remove_disk_lock.py:44 (TB) Store Name: site
+2023-05-18 07:34:25,526Z INFO  test_citrix_remove_disk_lock.py:48 (TB) SVM IPs for cluster : ['10.96.164.180']
+2023-05-18 07:34:25,530Z INFO  abstract_vdi_workflow.py:41 (TB) ######Inside-Init-AbstractVdiWorkflow###########################
+2023-05-18 07:34:25,530Z INFO  abstract_vdi_workflow.py:45 (TB) <testcases.pe_citrix_vdi.test_citrix_remove_disk_lock.TestCitrixRemoveDiskLock object at 0x146fea100>
+2023-05-18 07:34:25,530Z INFO  abstract_vdi_workflow.py:47 (TB) {'dir_to_check': 'C:\\Updated', 'citrix_info': {'citrix_pvs_server_ip': '10.52.129.174', 'username': 'systest\\Administrator', 'password': 'Nutanix/4u'}, 'disk_locator_name': 'new_vDisk_1', 'site_name': 'site', 'store_name': 'store'}
+2023-05-18 07:34:25,533Z INFO  op_factory.py:57 (TB) 
+2023-05-18 07:34:25,534Z INFO  op_factory.py:58 (TB) Create [PcOpGroup]
+2023-05-18 07:34:25,538Z INFO  op_factory.py:73 (TB)   description: [PC op group]
+2023-05-18 07:34:25,539Z INFO  op_factory.py:327 (TB)   Create verification[ExceptionVerification]
+2023-05-18 07:34:25,542Z INFO  op_factory.py:327 (TB)   Create verification[pc.PcFatalExistVerification]
+2023-05-18 07:34:25,546Z INFO  op_factory.py:327 (TB)   Create verification[pc.PcProcessStatsInfoVerification]
+2023-05-18 07:34:25,547Z INFO  abstract_vdi_workflow.py:68 (TB) ######Inside-Run-AbstractVdiWorkflow###########################
+2023-05-18 07:34:25,547Z INFO  citrix_vdi_workflow.py:359 (TB) Create test steps
+2023-05-18 07:34:25,548Z INFO  citrix_vdi_workflow.py:325 (TB) Remove vDisk lock
+2023-05-18 07:34:25,550Z INFO  op_factory.py:57 (TB) 
+2023-05-18 07:34:25,550Z INFO  op_factory.py:58 (TB) Create [CitrixPVSVdiskRemoveLockOp]
+2023-05-18 07:34:25,551Z INFO  op_factory.py:73 (TB)   description: [Verify lock is removed on the vDisk]
+2023-05-18 07:34:25,552Z INFO  op_factory.py:327 (TB)   Create verification[CitrixPVSRemoveVdiskLockVerification]
+2023-05-18 07:34:25,554Z INFO  format_helper.py:20 (TB) 
+2023-05-18 07:34:25,554Z INFO  format_helper.py:21 (TB) **************************************************
+2023-05-18 07:34:25,555Z INFO  format_helper.py:22 (TB) Start step  : [CitrixVDIWorkflow] PC op group
+2023-05-18 07:34:25,555Z INFO  format_helper.py:24 (TB) **************************************************
+2023-05-18 07:34:25,555Z INFO  format_helper.py:25 (TB) 
+2023-05-18 07:34:25,893Z INFO  ssh_entity.py:152 (TB) Execute cmd [date +%s] on 10.96.164.180 with user nutanix
+2023-05-18 07:34:26,498Z INFO  ssh_entity.py:166 (TB) {'status': 0, 'stdout': '1684395266\n', 'stderr': ''}
+2023-05-18 07:34:26,499Z INFO  ssh_pcvm.py:216 (TB) Current PC Time : Thu May 18 13:04:26 2023 
+2023-05-18 07:34:26,500Z INFO  abstract_op.py:265 (TB) The current cluster time: 2023-05-18 13:04:26
+2023-05-18 07:34:26,503Z INFO  abstract_testbed_info.py:64 (TB)   Load [cluster] info.
+2023-05-18 07:34:31,004Z INFO  st_prism_client.py:153 (TB) Set [https://10.96.164.189:9440] as default url for API
+2023-05-18 07:34:31,006Z INFO  st_prism_client.py:208 (TB) Reuse virtual ip [10.96.164.189]
+2023-05-18 07:34:32,235Z INFO  st_prism_client.py:211 (TB) Use virtual ip [10.96.164.189] for API
+2023-05-18 07:34:33,582Z INFO  decorators.py:37 (TB) Execution time of load() is 7.08 second(s).
+2023-05-18 07:34:33,583Z INFO  abstract_op.py:270 (TB) Usage after loading TestbedInfo before ####
+2023-05-18 07:34:33,585Z INFO  diagnosis.py:20 (TB) Memory: [67.921875MB, 41.47%], CPU [0.00%], Threads [1]
+2023-05-18 07:34:33,590Z INFO  abstract_op.py:276 (TB) ==================================================
+2023-05-18 07:34:33,591Z INFO  format_helper.py:20 (TB) 
+2023-05-18 07:34:33,592Z INFO  format_helper.py:21 (TB) **************************************************
+2023-05-18 07:34:33,592Z INFO  format_helper.py:22 (TB) Start step 1 : [CitrixPVSVdiskRemoveLockOp] Verify lock is removed on the vDisk
+2023-05-18 07:34:33,593Z INFO  format_helper.py:24 (TB) **************************************************
+2023-05-18 07:34:33,594Z INFO  format_helper.py:25 (TB) 
+2023-05-18 07:34:33,595Z INFO  abstract_op.py:265 (TB) The current cluster time: 2023-05-18 13:04:33
+2023-05-18 07:34:33,597Z INFO  testbed_info.py:1703 (TB) Load testbed info from [auto_cluster_qms_svc_patch_testing_f31284fcb36a].
+2023-05-18 07:34:33,598Z INFO  abstract_testbed_info.py:64 (TB)   Load [cluster] info.
+2023-05-18 07:34:35,880Z INFO  abstract_testbed_info.py:64 (TB)   Load [host] info.
+2023-05-18 07:34:38,151Z INFO  decorators.py:37 (TB) Execution time of load() is 4.56 second(s).
+2023-05-18 07:34:38,152Z INFO  abstract_op.py:270 (TB) Usage after loading TestbedInfo before ####
+2023-05-18 07:34:38,152Z INFO  diagnosis.py:20 (TB) Memory: [69.203125MB, 42.24%], CPU [0.00%], Threads [1]
+2023-05-18 07:34:38,153Z INFO  abstract_op.py:276 (TB) ==================================================
+2023-05-18 07:34:42,838Z INFO  citrix_studio.py:79 (TB) .\remove_disk_lock.ps1     -DiskLocatorName new_vDisk_1 -SiteName site     -StoreName store
+2023-05-18 07:34:47,474Z INFO  citrix_studio.py:90 (TB) CMD OUTPUT: Loading the XenDesktop cmdlets into this session...
+Remove Lock for PVS vDisk - new_vDisk_1
+
+2023-05-18 07:34:47,475Z INFO  citrix_studio.py:91 (TB) CMD ERROR: C:\Users\Administrator.SYSTEST\remove_disk_lock.ps1 : Disk Lock is not removed successfully.
+At line:1 char:1
++ .\remove_disk_lock.ps1     -DiskLocatorName new_vDisk_1 -SiteName sit ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,remove_disk_lock.ps1
+2023-05-18 07:34:47,476Z INFO  abstract_op.py:286 (TB) ==================================================
+2023-05-18 07:34:47,478Z INFO  abstract_op.py:295 (TB) Usage after execute ####
+2023-05-18 07:34:47,479Z INFO  diagnosis.py:20 (TB) Memory: [71.9375MB, 43.91%], CPU [0.00%], Threads [1]
+2023-05-18 07:34:47,480Z INFO  testbed_info.py:1703 (TB) Load testbed info from [auto_cluster_qms_svc_patch_testing_f31284fcb36a].
+2023-05-18 07:34:47,481Z INFO  abstract_testbed_info.py:64 (TB)   Load [cluster] info.
+2023-05-18 07:34:50,063Z INFO  abstract_testbed_info.py:64 (TB)   Load [host] info.
+2023-05-18 07:34:52,578Z INFO  decorators.py:37 (TB) Execution time of load() is 5.10 second(s).
+2023-05-18 07:34:52,579Z INFO  abstract_op.py:300 (TB) Usage after loading TestbedInfo After ####
+2023-05-18 07:34:52,581Z INFO  diagnosis.py:20 (TB) Memory: [72.734375MB, 44.39%], CPU [0.00%], Threads [1]
+2023-05-18 07:34:52,581Z INFO  format_helper.py:20 (TB) 
+2023-05-18 07:34:52,582Z INFO  format_helper.py:21 (TB) **************************************************
+2023-05-18 07:34:52,583Z INFO  format_helper.py:22 (TB) Complete step 1 : [CitrixPVSVdiskRemoveLockOp] Verify lock is removed on the vDisk
+2023-05-18 07:34:52,584Z INFO  format_helper.py:24 (TB) **************************************************
+2023-05-18 07:34:52,584Z INFO  format_helper.py:25 (TB) 
+2023-05-18 07:34:52,585Z INFO  abstract_op.py:304 (TB) The current cluster time: 2023-05-18 13:04:47
+2023-05-18 07:34:52,586Z INFO  abstract_op.py:309 (TB) Execute verifications.
+2023-05-18 07:34:52,588Z INFO  citrix_studio.py:79 (TB) asnp citrix*;  Get-PvsDiskInfo  -Name new_vDisk_1     -SiteName site -StoreName store
+2023-05-18 07:34:56,104Z INFO  citrix_studio.py:90 (TB) CMD OUTPUT: 
+
+DiskLocatorId              : 053c16ce-b2ef-4e3c-b2d9-f445ef1cda15
+Guid                       : 053c16ce-b2ef-4e3c-b2d9-f445ef1cda15
+DiskLocatorName            : new_vDisk_1
+Name                       : new_vDisk_1
+SiteId                     : 579eab2a-649e-4a4b-8d44-2339d8eec836
+SiteName                   : Site
+StoreId                    : 7ac1b13f-3334-4fce-ae00-61308faf0d24
+StoreName                  : Store
+Description                : 
+MenuText                   : 
+ServerId                   : c3ec57c1-83bf-4c2f-892d-d4d2c50cb351
+ServerName                 : CPVS1
+Enabled                    : True
+Role                       : 100
+Mapped                     : False
+EnabledForDevice           : 
+Active                     : False
+RebalanceEnabled           : False
+RebalanceTriggerPercent    : 25
+SubnetAffinity             : 0
+DiskUpdateDeviceId         : 00000000-0000-0000-0000-000000000000
+DiskUpdateDeviceName       : 
+TemporaryVersionSet        : False
+Class                      : 
+ImageType                  : 
+DiskSize                   : 42949672960
+VhdBlockSize               : 32768
+LogicalSectorSize          : 512
+WriteCacheSize             : 64
+AutoUpdateEnabled          : False
+ActivationDateEnabled      : False
+AdPasswordEnabled          : True
+HaEnabled                  : True
+PrinterManagementEnabled   : False
+WriteCacheType             : 9
+LicenseMode                : 0
+AccelerateOfficeActivation : False
+ActiveDate                 : 
+LongDescription            : 
+OperatingSystem            : 
+OsType                     : 
+SerialNumber               : a962a98d-0957-4d04-87a9-f662f25126fd
+Date                       : 03/31/2023  03:32:28
+Author                     : 
+Title                      : 
+Company                    : 
+InternalName               : C:\PVS_Services\new_vDisk_1.vhdx
+OriginalFile               : C:\PVS_Services\new_vDisk_1.vhdx
+HardwareTarget             : 
+MajorRelease               : 1
+MinorRelease               : 0
+Build                      : 1
+ClearCacheDisabled         : 0
+VHDX                       : True
+DeviceCount                : 0
+Locked                     : False
+
+
+
+
+2023-05-18 07:34:56,106Z INFO  citrix_studio.py:91 (TB) CMD ERROR: 
+2023-05-18 07:34:56,107Z INFO  citrix_pvs_remove_vdisk_lock_verification.py:63 (TB) Disk lock is removed successfully.
+2023-05-18 07:34:56,119Z INFO  exception_decoder.py:64 (TB) Active state of the code during exception can be found at VerificationGroup_failure_2023-05-18T13_04_56.108304.log
+2023-05-18 07:34:56,121Z ERROR verification_group.py:150 (TB) Traceback (most recent call last):
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/verification/verification_group.py", line 140, in verify
+    verification.verify()
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/verification/verification_group.py", line 164, in verify
+    self.status = VerificationStatus.get_worse_result(status_list=status_list)
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/verification/verification.py", line 45, in get_worse_result
+    raise VerificationException("Hit exception in verification code.")
+workflows.systest.verification.verification.VerificationException: Hit exception in verification code.
+
+2023-05-18 07:34:56,122Z ERROR abstract_op.py:535 (TB) Traceback (most recent call last):
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/operation/abstract_op.py", line 310, in run
+    self._verify()
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/operation/abstract_op.py", line 586, in _verify
+    self.default_verification_group.verify()
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/verification/verification_group.py", line 164, in verify
+    self.status = VerificationStatus.get_worse_result(status_list=status_list)
+  File "/Users/sandeepkollipara/VDI_Automation/nutest-py3-tests/workflows/systest/verification/verification.py", line 45, in get_worse_result
+    raise VerificationException("Hit exception in verification code.")
+workflows.systest.verification.verification.VerificationException: Hit exception in verification code.
+
+2023-05-18 07:34:56,123Z INFO  abstract_op.py:317 (TB) Calculate the task/verification pass rate.
+2023-05-18 07:34:56,123Z INFO  abstract_op.py:448 (TB) [CitrixPVSVdiskRemoveLockOp] Result RUNNING, duration 0:00:14
+2023-05-18 07:34:56,124Z INFO  abstract_op.py:450 (TB) [NOT_RUN] 
+2023-05-18 07:34:56,124Z INFO  abstract_op.py:456 (TB)    [NOT_RUN] 
+2023-05-18 07:34:56,125Z INFO  abstract_op.py:325 (TB) Usage after verification ####
+2023-05-18 07:34:56,126Z INFO  diagnosis.py:20 (TB) Memory: [73.28125MB, 44.73%], CPU [0.00%], Threads [1]
+2023-05-18 07:34:56,126Z INFO  assisted_triage.py:59 (TB) SKIP: Assisted Triage is not enabled.
+2023-05-18 07:34:56,127Z INFO  abstract_op_group.py:251 (TB) Step    Name                          Start                 Complete              Duration    Result
+2023-05-18 07:34:56,128Z INFO  abstract_op_group.py:253 (TB) ------------------------------------------------------------------------------------------------------------------------
+2023-05-18 07:34:56,129Z INFO  abstract_op_group.py:259 (TB) 1       CitrixPVSVdiskRemoveLockOp    2023-05-18 13:04:33   2023-05-18 13:04:47   0:00:14     RUNNING
+2023-05-18 07:34:56,129Z INFO  abstract_op.py:286 (TB) ==================================================
+2023-05-18 07:34:56,453Z INFO  ssh_entity.py:152 (TB) Execute cmd [date +%s] on 10.96.164.180 with user nutanix
+2023-05-18 07:34:59,852Z INFO  ssh_entity.py:166 (TB) {'status': 0, 'stdout': '1684395299\n', 'stderr': ''}
+2023-05-18 07:34:59,853Z INFO  ssh_pcvm.py:216 (TB) Current PC Time : Thu May 18 13:04:59 2023 
+2023-05-18 07:34:59,854Z INFO  abstract_op.py:295 (TB) Usage after execute ####
+2023-05-18 07:34:59,854Z INFO  diagnosis.py:20 (TB) Memory: [73.71875MB, 44.99%], CPU [0.00%], Threads [2]
+2023-05-18 07:34:59,855Z INFO  abstract_testbed_info.py:64 (TB)   Load [cluster] info.
+2023-05-18 07:35:02,257Z INFO  abstract_testbed_info.py:64 (TB)   Load [fatal] info.
+2023-05-18 07:37:10,119Z WARN  nutest_error.py:59 (TB) The exception message is
+HTTP get https://10.96.164.189:9440/api/nutanix/v3/prism_central failed. Response: <Response [405]>
+{
+    "message": "The method is not allowed for the requested URL."
+}
+
+2023-05-18 07:37:10,474Z WARN  nutest_error.py:59 (TB) The exception message is
+get request failed for https://10.96.164.189:9440/api/nutanix/v3/prism_central with status code 405
+2023-05-18 07:37:10,476Z ERROR decorators.py:66 (TB) (<workflows.systest.lib.st_prism_client.StPrismClient object at 0x1477794f0>, 'get', '/prism_central')
+2023-05-18 07:37:10,478Z ERROR decorators.py:67 (TB) {}
+2023-05-18 07:37:10,480Z ERROR decorators.py:68 (TB) "{\n    \"message\": \"The method is not allowed for the requested URL.\"\n}\n"
+2023-05-18 07:37:10,827Z INFO  ssh_entity.py:152 (TB) PID-93530 : Thread-11 : Execute cmd [find /home/log/messages -type f -mmin -3.75 | sudo xargs zgrep -H -m 3 'SIGSEGV';find ~/data/logs/*.FATAL* -type f -mmin -3.75 | xargs zgrep -H -m 50 '' | grep -Ev 'QFATAL|/h/exit handler invoked by user - aborting|Running on machine|Log file created at|Log line format|Binary: Built with|Binary file \(standard input\) matches|ERGDWN Could not start task dispatcher|ERGDWN Error polling for the subtask|ERGDWN Could not get task from Ergon|ERGDWN Could not update task in Ergon|ERGDWN Could not create task in Ergon|ERGDWN Could not poll for tasks in Ergon';find ~/data/logs/*.out* -type f -mmin -3.75 | xargs zgrep -H -m 3 'Program terminated with signal 11, Segmentation fault';find ~/data/cores/* -type f  | xargs zgrep -H -m 3 'SIGSEGV' | grep -Ev 'Binary file \(standard input\) matches';find ~/data/logs/*.out* -type f -mmin -3.75 | xargs zgrep -H -m 3 'Killing process' | grep -Ev 'Killing process as application has not notified';find ~/data/logs/*.out* -type f -mmin -3.75 | xargs zgrep -H -m 3 'SIGSEGV';find ~/data/logs/aesdb/* -type f -mmin -3.75 | xargs zgrep -H -m 3 WARN | grep -Ev 'DUMPING STATS|STATISTIC|] $';find ~/data/logs/*.out* -type f -mmin -3.75 | xargs zgrep -H -m 3 'SIGFPE';find ~/data/logs/*.out* -type f -mmin -3.75 | xargs zgrep -H -m 3 'SIGABRT';find ~/*hs_err* -type f -mmin -3.75 -exec grep -H '\n' {} \; -print;find ~/data/cores/*hs_err* -type f -mmin -3.75;find ~/data/cores/prism*hprof -type f -mmin -3.75;find ~/data/logs/aplos* -type f -mmin -3.75 | xargs zgrep -A 100 'Detected greenlet overrun';find ~/data/logs/aplos* -type f -mmin -3.75 | xargs zgrep -H -m 3 '\[DANGER\] async queue is full !!!';find ~/data/logs/catalina* -type f -mmin -3.75 | xargs zgrep -H -m 3 'OnOutOfMemoryError' | grep -v catalina.sh;echo $hack_for_zero_return] on 10.96.164.180 with user nutanix
+2023-05-18 07:37:15,815Z INFO  ssh_entity.py:166 (TB) PID-93530 : Thread-11 : {'status': 0, 'stdout': '\n', 'stderr': "find: '/home/nutanix/data/cores/*': No such file or directory\nfind: '/home/nutanix/*hs_err*': No such file or directory\nfind: '/home/nutanix/data/cores/*hs_err*': No such file or directory\nfind: '/home/nutanix/data/cores/prism*hprof': No such file or directory\n"}
+2023-05-18 07:37:15,828Z ERROR abstract_testbed_info.py:70 (TB) Thread leak: [1->2]
+2023-05-18 07:37:15,831Z INFO  abstract_testbed_info.py:64 (TB)   Load [process_stats] info.
+2023-05-18 07:37:15,852Z INFO  ssh_entity.py:152 (TB) PID-93530 : Thread-36 : Execute cmd [source /etc/profile;genesis status] on 10.96.164.180 with user nutanix
+2023-05-18 07:37:21,436Z INFO  ssh_entity.py:152 (TB) PID-93530 : Thread-36 : Execute cmd [tail -n 1000 ~/data/logs/sysstats/top.INFO ] on 10.96.164.180 with user nutanix
+2023-05-18 07:37:25,641Z INFO  decorators.py:37 (TB) Execution time of load() is 145.79 second(s).
+2023-05-18 07:37:25,643Z INFO  abstract_op.py:300 (TB) Usage after loading TestbedInfo After ####
+2023-05-18 07:37:25,648Z INFO  diagnosis.py:20 (TB) Memory: [49.25MB, 30.08%], CPU [0.00%], Threads [2]
+2023-05-18 07:37:25,649Z INFO  format_helper.py:20 (TB) 
+2023-05-18 07:37:25,650Z INFO  format_helper.py:21 (TB) **************************************************
+2023-05-18 07:37:25,651Z INFO  format_helper.py:22 (TB) Complete step  : [CitrixVDIWorkflow] PC op group
+2023-05-18 07:37:25,654Z INFO  format_helper.py:24 (TB) **************************************************
+2023-05-18 07:37:25,657Z INFO  format_helper.py:25 (TB) 
+2023-05-18 07:37:25,659Z INFO  abstract_op.py:304 (TB) The current cluster time: 2023-05-18 13:04:59
+2023-05-18 07:37:25,660Z INFO  abstract_op.py:309 (TB) Execute verifications.
+2023-05-18 07:37:25,672Z INFO  abstract_op.py:317 (TB) Calculate the task/verification pass rate.
+2023-05-18 07:37:25,678Z INFO  abstract_op.py:448 (TB) [CitrixVDIWorkflow] Result NONCRITICAL, duration 0:00:31
+2023-05-18 07:37:25,679Z INFO  abstract_op.py:450 (TB) [NONCRITICAL] [0/1] VerificationGroup
+2023-05-18 07:37:25,679Z INFO  abstract_op.py:456 (TB)    [NONCRITICAL] [0/1] sub-steps PASS
+2023-05-18 07:37:25,680Z INFO  abstract_op.py:456 (TB)    [PASS] [0] exception(s) found.
+2023-05-18 07:37:25,680Z INFO  abstract_op.py:456 (TB)    [PASS] [0] Unexpected FATALs found in the PC, [0] Expected FATALs found in the PC
+2023-05-18 07:37:25,680Z INFO  abstract_op.py:456 (TB)    [NA] Process stats information
+2023-05-18 07:37:25,681Z INFO  abstract_op.py:458 (TB) 
+2023-05-18 07:37:25,682Z INFO  abstract_op.py:459 (TB) 
++--------------------+-----------------+
+|   CVM --------->   |  10.96.164.180  |
++====================+=================+
+|      PROCESS       |    CPU | MEM    |
++--------------------+-----------------+
+|     acropolis      |    2.2 | 1.0    |
++--------------------+-----------------+
+|   alert_manager    |    0.4 | 0.5    |
++--------------------+-----------------+
+|      anduril       |    0.0 | 0.7    |
++--------------------+-----------------+
+|       aplos        |    0.6 | 1.3    |
++--------------------+-----------------+
+|    aplos_engine    |    0.2 | 1.0    |
++--------------------+-----------------+
+|      arithmos      |    0.4 | 0.6    |
++--------------------+-----------------+
+|       athena       |    0.0 | 1.0    |
++--------------------+-----------------+
+|     cassandra      |    1.4 | 8.4    |
++--------------------+-----------------+
+|      catalog       |    0.0 | 0.6    |
++--------------------+-----------------+
+|      cerebro       |    0.4 | 0.6    |
++--------------------+-----------------+
+|   cluster_config   |    0.2 | 0.9    |
++--------------------+-----------------+
+|      curator       |    2.6 | 1.1    |
++--------------------+-----------------+
+|       delphi       |    0.2 | 0.6    |
++--------------------+-----------------+
+|        flow        |    0.0 | 0.5    |
++--------------------+-----------------+
+| ikat_control_plane |    0.0 | 0.5    |
++--------------------+-----------------+
+|     ikat_proxy     |    0.4 | 0.5    |
++--------------------+-----------------+
+|  insights_server   |    5.6 | 0.8    |
++--------------------+-----------------+
+|       lazan        |    0.0 | 0.5    |
++--------------------+-----------------+
+|       narsil       |    0.0 | 0.4    |
++--------------------+-----------------+
+|       prism        |   123.4 | 3.8   |
++--------------------+-----------------+
+|      stargate      |    3.8 | 9.9    |
++--------------------+-----------------+
+| sys_stat_collector |    2.2 | 0.5    |
++--------------------+-----------------+
+|       uhura        |    0.2 | 0.6    |
++--------------------+-----------------+
+|     zookeeper      |    0.4 | 2.7    |
++--------------------+-----------------+
+2023-05-18 07:37:25,683Z INFO  abstract_op.py:325 (TB) Usage after verification ####
+2023-05-18 07:37:25,683Z INFO  diagnosis.py:20 (TB) Memory: [52.109375MB, 31.81%], CPU [0.00%], Threads [2]
+2023-05-18 07:37:25,684Z INFO  assisted_triage.py:59 (TB) SKIP: Assisted Triage is not enabled.
+2023-05-18 07:37:25,704Z INFO  nutest_test_runner.py:441 (TB) TEST BODY completed in 182s
+2023-05-18 07:37:25,704Z STAGE nutest_test_runner.py:483  ------------------------------------------------------------
+2023-05-18 07:37:25,704Z STAGE nutest_test_runner.py:483  TEST TEARDOWN
+2023-05-18 07:37:25,705Z STAGE nutest_test_runner.py:483  ------------------------------------------------------------
+2023-05-18 07:37:25,710Z INFO  nutest_test_runner.py:495 (TT) TEST TEARDOWN completed in 0s
+2023-05-18 07:37:25,711Z STAGE nutest_test_runner.py:398  ------------------------------------------------------------
+2023-05-18 07:37:25,711Z STAGE nutest_test_runner.py:398  TEST POSTRUN
+2023-05-18 07:37:25,712Z STAGE nutest_test_runner.py:398  ------------------------------------------------------------
+2023-05-18 07:37:25,714Z INFO  nutest_test_runner.py:404 (TPO) Executing framework.lib.nos_cluster_pre_post_runs.update_end_time
+2023-05-18 07:37:30,717Z INFO  nutest_test_runner.py:404 (TPO) Executing framework.lib.nos_cluster_pre_post_runs.collect_cluster_logs
+2023-05-18 07:37:59,665Z INFO  nutest_test_runner.py:422  Test Post Run completed in 34s
+2023-05-18 07:37:59,668Z STAGE nutest_test_runner.py:564  ------------------------------------------------------------
+2023-05-18 07:37:59,669Z STAGE nutest_test_runner.py:564  TEST RESULT
+2023-05-18 07:37:59,669Z STAGE nutest_test_runner.py:564  ------------------------------------------------------------
+2023-05-18 07:37:59,670Z INFO  nutest_test_runner.py:566  TestCitrixRemoveDiskLock.test                      PASSED
